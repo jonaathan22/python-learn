@@ -1,0 +1,10 @@
+Course = 'Python Programming'
+print(Course.upper())
+print(Course.lower())
+print(Course.find('Programming'))
+print(len(Course))
+print(Course.replace('Programming', 'Coding'))
+print(Course.split())
+print(Course.title())
+print('Python' in Course)
+print(Course[0:6])
